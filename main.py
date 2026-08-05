@@ -48,7 +48,7 @@ def main():
         show_result(won,secret_word)
         playing=play_again()
         if not playing:
-            print(Style.BRIGHT+Fore.CYAN+"Thanks for playing....سس")
+            print(Style.BRIGHT+Fore.CYAN+"Thanks for playing...")
 
 if __name__ == "__main__":
     main()

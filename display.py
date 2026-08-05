@@ -29,7 +29,7 @@ def show_word(secret_word, guessed_letters):
         else:
             word.append("_")
 
-    print(Style.BRIGHT+Fore.BLUE+" ".join(word))
+    print(Style.BRIGHT+Fore.LIGHTCYAN_EX+" ".join(word))
     
 def show_wrong_letters(guessed_letters, secret_word):
 
@@ -43,7 +43,7 @@ def show_wrong_letters(guessed_letters, secret_word):
 
 def show_hangman(lives):
 
-    print(Fore.BLUE+HANGMAN_STAGES[lives])
+    print(Fore.LIGHTCYAN_EX + HANGMAN_STAGES[lives])
 
 def show_result(won, secret_word):
     if won:

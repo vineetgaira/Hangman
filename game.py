@@ -15,7 +15,7 @@ def start_game():
 
 def get_guess(guessed_letters):
 
-    guess = input(Fore.GREEN+"Guess a letter :").lower().strip()
+    guess = input(Fore.LIGHTCYAN_EX+"Guess a letter :").lower().strip()
     if len(guess) !=1 or not guess.isalpha():
         return "invalid", guess
     elif guess in guessed_letters:
