@@ -4,9 +4,6 @@ from ascii_art import HANGMAN_STAGES
 colorama.init(autoreset=True)
 
 
-def clear_screen():
-    print("\033[H\033[J", end="")
-
 def welcome():print(Fore.BLUE+r'''
      _                                             
 | |                                           
