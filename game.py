@@ -1,8 +1,10 @@
 import colorama
-from colorama import Fore, Style
+from colorama import Fore
+
 colorama.init(autoreset = True)
 from constants import MAX_LIVES
 from words import get_random_word
+
 
 def start_game():
     secret_word = get_random_word()

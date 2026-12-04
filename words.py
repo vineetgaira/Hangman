@@ -1,7 +1,6 @@
-import requests
 import random
 
-
+import requests
 
 WORDS = ["apotheosizing","bonspiel","deaired","sautoir","spiritedly","naturalizes","kevels","pere","thematically","cory","unwarier","outjumps","thralls",
          "selvages","fere","subtask","finca","hegiras","cresol","shtetl","deflector","checkerboard","anticlines","bibliomaniacal","retinal","empressements",

@@ -1,6 +1,8 @@
 import colorama
 from colorama import Fore, Style
+
 from ascii_art import HANGMAN_STAGES
+
 colorama.init(autoreset=True)
 
 

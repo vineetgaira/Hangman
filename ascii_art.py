@@ -1,5 +1,5 @@
 import colorama
-from colorama import Fore,Style
+
 colorama.init(autoreset=True)
 
 stage_6 = r"""

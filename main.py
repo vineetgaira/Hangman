@@ -1,10 +1,12 @@
 import colorama
-from colorama import Fore,Style
+from colorama import Fore, Style
+
 colorama.init(autoreset=True)
 
-from game import start_game, get_guess, update_game, check_win, check_lose, play_again
-from display import welcome, show_word, show_wrong_letters, show_hangman,show_result
+from display import show_hangman, show_result, show_word, show_wrong_letters, welcome
+from game import check_lose, check_win, get_guess, play_again, start_game, update_game
 from utils import clear_screen
+
 
 def main():
     clear_screen()
